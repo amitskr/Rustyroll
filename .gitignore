@@ -1,0 +1,22 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# macOS
+.DS_Store
+*.dmg
+
+# Local runtime state / tokens (never commit)
+etp_rt.token
+state.json
+*.log
+
+# IDE
+.vscode/
+.idea/

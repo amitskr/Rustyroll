@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --rr-bg: #141414;
+  --rr-surface: #1f1f1f;
+  --rr-surface-hover: #292929;
+  --rr-accent: #f47521; /* Crunchyroll orange; swap to #e50914 for Netflix red */
+  --rr-accent-hover: #ff8c3d;
+  --rr-text: #ffffff;
+  --rr-muted: #a3a3a3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--rr-bg);
+  color: var(--rr-text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+}
+
+/* macOS Overlay titlebar drag region */
+.drag-region {
+  -webkit-app-region: drag;
+}
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* Hide horizontal carousel scrollbars cleanly */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
